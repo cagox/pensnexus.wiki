@@ -5,7 +5,7 @@ This timeline is a projection and is not promised to be exact.
 
 Do not consider it a finalized schedule just yet.
 
-### January 17 - 19 2026
+### January 16 - 19 2026
 - Finalizing Initial plans.
     - The initial directory structure is in place, and I am brainstorming Some structure details.
 - Initial Dev environment setup.
@@ -22,3 +22,12 @@ Do not consider it a finalized schedule just yet.
         - If I use the VS Code interface for this step it will simplify things.
 - Recreate dev server, and record setup.
    - Explain that setup will be similar regardless of VPN provider.
+
+### January 20 - 22 2026
+Start work on Milestone 1 backend.
+
+### March 23 - April 25 2026
+Expect no work in this time period. I will be away during this time.
+
+### May 1 - 3 2026
+Assuming Ubuntu 26.04 releases on schedule, I will migrate the system from 24.04 to 26.04 and record the process.

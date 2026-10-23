@@ -71,17 +71,18 @@ If a token is requested by the client, but doesn’t exist in the database, the 
 These items will be implemented as appropriate, starting from the beginning and updated as needed. They can be thought of somewhat as Milestone 0 as well.
 
 ## Milestone 1: User Authentication
-- [ ] Create User data classes and tables.
-- [ ] Add code to insert and retrieve users from the database.
-- [ ] Create setup script to create initial admin user.
-- [ ] Add code/forms to register a user.
-- [ ] Add code to verify a user.
-- [ ] Add code to open/close registration for new users. (Implies Admin Dashboard)
-- [ ] Add code to authenticate and create tokens.
-- [ ] Add code to verify that user is authenticated.
-- [ ] Add code to log out.
+- [x] Create User data classes and tables.
+- [x] Add code to insert and retrieve users from the database.
+- [x] Create setup script to create initial admin user.
+- [ ] Add code to login/logout
 - [ ] Make header offer a login button if not authenticated.
+- [ ] Add a redis layer to speed up appropriate lookups.
+- [ ] Add code/forms to register a user.
 - [ ] Add code to create default profile when registering.
+- [ ] Add code to verify a user (TOTP).
+    - [ ] Add code to authenticate and create tokens.
+    - [ ] Add code to verify that user is authenticated.
+- [ ] Add code to open/close registration for new users. (Implies Admin Dashboard)
 - [ ] Unit Testing.
 
 ## Milestone 2: Issue Tracker
@@ -102,10 +103,14 @@ These items will be implemented as appropriate, starting from the beginning and 
 - [ ] Unit testing.
 
 ## Milestone 3: Initial Live Server Setup
-- [ ] Configure Dev server
+- [ ] Configure server
+	- nginx
+	- redis
+	- postgresql/psql
+	- 
 - [ ] Upload and build files
 - [ ] Create Admin user and profile
-- [ ] Start server for testing.
+- [ ] Daemonize server
 - [ ] Register  normal User.
 - [ ] Create and comment on a few issues in the issue tracker.
 - [ ] Get friends to play around with the issue tracker.

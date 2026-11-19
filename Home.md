@@ -107,11 +107,14 @@ These items will be implemented as appropriate, starting from the beginning and 
 	- nginx
 	- redis
 	- postgresql/psql
-	- 
-- [ ] Upload and build files
+- [ ] pull files from repo
+- [ ] create venv
+- [ ] Install prerequisites (pip install -r requirements.txt)
+- [ ] Install React app (npm install from web folder)
+- [ ] use SQLAlchemy to build database
 - [ ] Create Admin user and profile
 - [ ] Daemonize server
-- [ ] Register  normal User.
+- [ ] Register normal User.
 - [ ] Create and comment on a few issues in the issue tracker.
 - [ ] Get friends to play around with the issue tracker.
 
